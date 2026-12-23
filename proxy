@@ -1,7 +1,7 @@
 #!/bin/bash
 
 PROXY_HOST="127.0.0.1"
-PROXY_PORT="7890"
+PROXY_PORT="6666"
 PROXY_URL="http://${PROXY_HOST}:${PROXY_PORT}"
 PROXY_CONF="/etc/systemd/system/docker.service.d/http-proxy.conf"
 ENV_FILE="/etc/environment"
